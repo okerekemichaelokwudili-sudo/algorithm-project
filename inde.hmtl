@@ -1,0 +1,24 @@
+!-- SOLUTION OF THE FIRST ALGORITHM
+ create a container variable to hold a sentence
+ create a container to hold a length/character count
+ read the sentence character by character and add one to the length container
+ print the length of the sentence
+ 
+ 
+ SOLUTION NUMBER TWO OF THE ALGORITHM
+ create a container to hold the sentence 
+ create another character to hold the word count
+ read the sentence character by character and add 1 to the word count after every space
+ read the sentence character by character and add 1 to the word count after a.
+ print word count
+
+
+
+
+ SOLUTION NUMBER THREE OF THE ALGORITHM
+ create a container to hold the sentence
+ create another container to hold the vowel count
+ create a container to hold the vowel
+ read the sentence character and add one of the vowel count if true.
+ print vowel count
+ -->
